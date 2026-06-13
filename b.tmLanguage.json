@@ -1,0 +1,59 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "B",
+    "scopeName": "source.b",
+    "fileTypes": ["b"],
+    "patterns": [
+        {
+            "name": "comment.block.b",
+            "begin": "/\\*",
+            "end": "\\*/"
+        },
+        {
+            "name": "storage.type.b",
+            "match": "\\b(auto|extrn)\\b"
+        },
+        {
+            "name": "keyword.control.b",
+            "match": "\\b(if|else|while|switch|case|default|goto|break|return)\\b"
+        },
+        {
+            "name": "entity.name.function.b",
+            "match": "\\b([a-zA-Z_][a-zA-Z0-9_]*)(?=\\s*\\()"
+        },
+        {
+            "name": "string.quoted.double.b",
+            "begin": "\"",
+            "end": "\"",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.b",
+                    "match": "\\*[0et*'\"n]"
+                }
+            ]
+        },
+        {
+            "name": "string.quoted.single.b",
+            "begin": "'",
+            "end": "'",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.b",
+                    "match": "\\*[0et*'\"n]"
+                }
+            ]
+        },
+        {
+            "name": "constant.numeric.octal.b",
+            "match": "\\b0[0-7]+\\b"
+        },
+        {
+            "name": "constant.numeric.decimal.b",
+            "match": "\\b[0-9]+\\b"
+        },
+        {
+            "name": "keyword.operator.b",
+            "match": "=\\+|=-|=\\*|=/|=%|=>>|=<<|=&|=\\^|=\\||==|!=|<=|>=|\\+\\+|--|<<|>>|[-+*/%&^|!~?:]"
+        }
+    ]
+}
